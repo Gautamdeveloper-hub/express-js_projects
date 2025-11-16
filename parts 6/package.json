@@ -1,0 +1,16 @@
+{
+  "name": "nmp-test",
+  "version": "1.0.0",
+  "description": "this project create is being to learn about npm .",
+  "license": "ISC",
+  "author": "complete coding",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
